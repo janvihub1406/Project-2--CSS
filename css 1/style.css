@@ -1,0 +1,58 @@
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #010811;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+/* Card */
+.card {
+    background: #081d34;
+    border-radius: 12px;
+    padding: 32px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+/* Title */
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00bfff;
+    margin-bottom: 20px;
+}
+
+/* Image (CENTERED FIX ✅) */
+.image {
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 100%;
+    max-width: 550px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Text */
+.text {
+    font-size: 14px;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
